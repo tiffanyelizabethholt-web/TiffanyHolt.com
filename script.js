@@ -64,4 +64,3 @@ backBtn.addEventListener("click", () => {
     sectionView.style.display = "none";
     box.style.display = "block";
 });
-
