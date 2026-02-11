@@ -64,3 +64,9 @@ backBtn.addEventListener("click", () => {
     sectionView.style.display = "none";
     box.style.display = "block";
 });
+document.querySelectorAll('.cigarette').forEach(cig => {
+  cig.addEventListener('click', function() {
+    this.classList.toggle('active');
+  });
+});
+
