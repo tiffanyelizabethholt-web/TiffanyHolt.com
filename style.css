@@ -108,3 +108,34 @@ body {
     margin-bottom: 30px;
     letter-spacing: 2px;
 }
+.cigarette-pack {
+  width: 120px;
+  height: 180px;
+  background: #b30000; /* cigarette box red */
+  border-radius: 10px;
+  position: relative;
+  margin: 100px auto;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.cigarette {
+  width: 12px;
+  height: 120px;
+  background: linear-gradient(to bottom, white 80%, #d4a373 20%);
+  margin: 0 4px;
+  border-radius: 3px;
+  position: relative;
+  bottom: -60px; /* hides half inside box */
+  transition: bottom 0.4s ease;
+  cursor: pointer;
+}
+
+/* Pop up effect */
+.cigarette:hover {
+  bottom: -20px;
+}
